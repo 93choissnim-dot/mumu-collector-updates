@@ -1,0 +1,22 @@
+{
+  "version": "0.7.100",
+  "base_version": "0.7.99",
+  "base_sha256": "3dcaf780f3aad39ec1427228e47adceeda33697df9cbb80f8578b7b9c899999d",
+  "files": {
+    "autumn_actions.py": "80bb9d68afef7e7ab83dba5936bbdbee5bac7f63fc1050f4bb0daedf634cb7df",
+    "autumn_vision.py": "9cf3caefa55ac31012e65dae7bcb94a9811ab00b507e1b416bcb7d6b0411a305",
+    "build_exe.py": "1d76236d974593d3bb79319227c9e3283efce02a24a0bff4a76c2572cd80f419",
+    "build_release.py": "95180f0d8b002a1cdad5accfe82b44f0fdb698f2cb8a81b41086d6606fca9298",
+    "fleet_ui.py": "e3307acd3793c6409f3bb513d1c9fca83f25795c66bceac8f69e81e10a3a7884",
+    "free_claim.py": "6c6a061089cc0784287f51c665fe4e6040982039acdc92a135f76f7bdd8000b1",
+    "frozen_entry.py": "6c88eac0d861a4c55de50b399b363f59e1ab4b4ac701678f554341277b1042c8",
+    "task_catalog.py": "8f202405ea2855513a7998c0c0991356c3a8a3875ada068a344567c2c79f223d",
+    "validate_improvements_ui.py": "2e5733f6956aada17a9b09cf26f06636d0ef72e42f1b8f7e617800d49ff13c2c",
+    "version.py": "e5f5c10da8c5f47fb1a037e813fca677ce4034d48a3674a59796a88c1f2478e4",
+    "vision.py": "df00e7bd6919ae98c59d8765d7c1d3f08a5472bf9c772cf073162ccc408d11ee",
+    "변경사항.txt": "886077a97f2dce9e410ef57c384371844830c7f1fef9107756315fc2cb015bb3",
+    "사용법.txt": "27e48300d9ca501d7311fe62f39e8c746d7f3637dbef88c80cd3c3a731234605",
+    "assets/treasure_event.json": "40259e3f652412d971c5dae903727f5879da7bb18a871789f65e20647037ef88",
+    "validate_v100_treasure.py": "f29fcd1ebacf557058c99553a12f530e99396b27cc24e5feccbdd973b4da2d12"
+  }
+}
