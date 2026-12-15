@@ -1,0 +1,15 @@
+{
+  "version": "0.7.101",
+  "base_version": "0.7.100",
+  "base_sha256": "8c0dd3b9f54477ca999d028a6216c8d5bd66b5af5a35ea57505c78586bfa379c",
+  "files": {
+    "build_exe.py": "3f373100d7ba7c10597515ae3327d699d21517fac7c5e03f7873d1dca0a8011a",
+    "build_release.py": "ccbe1dc727d00621a218baa9fc38e378d5b57feaa337863ffd9fe08188b0534c",
+    "frozen_entry.py": "1a7012396bafe5c5414f0d086b5669d9a28fd4fd3449c8b7c4bb656c01dd2629",
+    "ui_game_watch.py": "c51738c1085fa1f2cadde82ebbd29161a3d0888d48e1e2da73469026eb232e89",
+    "version.py": "1886676d6b818681f11161642998d4ffa1e0bf1f19722d7f53501e3c0c724a11",
+    "변경사항.txt": "45c390726118b361d7cc4e7f36e174fe58ef64248e1c2359b0c88f58584a7467",
+    "사용법.txt": "19c67ec6c5d548c7765a711e558714e2b49076ee974280623394db403acf006e",
+    "validate_v101_watch_startup.py": "b651ed6b5cb4195b75b8b45546edc25df66499de6150046151babab768a60980"
+  }
+}
